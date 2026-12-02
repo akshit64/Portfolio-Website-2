@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharti Banbotra — MBA Portfolio, Strategy &amp; Verified Credentials</title>
+  <meta
+    name="description"
+    content="MBA portfolio of Bharti Banbotra featuring 17 verified certifications across EY AI & Strategy, MYBharat leadership, NCC Grade 'A', and academic merit."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layer (Warm Editorial Orbs + Subtle Orbital Geometry) -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="orb orb-peach"></div>
+    <div class="orb orb-lavender"></div>
+    <div class="orb orb-mint"></div>
+    <svg class="orbital-bg-svg" viewBox="0 0 1200 800" fill="none">
+      <circle cx="960" cy="240" r="240" stroke="currentColor" stroke-dasharray="6 10" stroke-width="1.2" />
+      <circle cx="960" cy="240" r="320" stroke="currentColor" stroke-dasharray="3 12" stroke-width="1" />
+      <circle cx="180" cy="640" r="190" stroke="currentColor" stroke-dasharray="5 9" stroke-width="1" />
+    </svg>
+  </div>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Translucent Topbar -->
+  <header class="topbar" id="siteHeader">
+    <div class="container topbar-inner">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-dot" id="navMonogram">BB</span>
+        <span class="brand-name" id="navName">Bharti Banbotra</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#achievements">Certificates</a>
+        <a href="#experience">Exposure</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn-pill btn-outline btn-sm" id="openResumeBtn">
+          View Resume
+        </button>
+        <button
+          type="button"
+          class="theme-toggle"
+          id="themeToggleBtn"
+          aria-label="Toggle dark mode"
+          title="Toggle light/dark theme"
+        >
+          <span id="themeIcon" aria-hidden="true">🌙</span>
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#home">Home</a>
+      <a href="#about">About &amp; Academics</a>
+      <a href="#achievements">Certificates (17)</a>
+      <a href="#experience">Industry &amp; Leadership</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+      <button type="button" class="btn-pill btn-primary btn-block" id="mobileResumeBtn">View Executive CV</button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="domain-pills" id="heroDomainPills"></div>
+
+          <h1 class="hero-title">
+            <span id="heroFirstName">Bharti</span>
+            <span class="accent-name" id="heroLastName">Banbotra</span>
+          </h1>
+
+          <h2 class="hero-tagline" id="heroTagline">Business Strategy, AI Productivity &amp; Operations</h2>
+
+          <p class="hero-summary" id="heroSummary"></p>
+
+          <div class="hero-ctas">
+            <a href="#achievements" class="btn-pill btn-primary">
+              Explore Certificates
+              <span aria-hidden="true">→</span>
+            </a>
+            <button type="button" class="btn-pill btn-outline" id="heroResumeBtn">
+              View Resume
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-orbit">
+            <svg class="portrait-ring-svg" viewBox="0 0 360 360" fill="none" aria-hidden="true">
+              <circle cx="180" cy="180" r="172" stroke="currentColor" stroke-dasharray="6 8" stroke-width="1.5" />
+              <circle cx="180" cy="180" r="154" stroke="currentColor" stroke-dasharray="3 10" stroke-width="1.1" />
+            </svg>
+            <div class="portrait-circle">
+              <img
+                id="heroPortrait"
+                src="assets/portrait.jpg"
+                alt="Portrait of Bharti Banbotra"
+                loading="eager"
+              />
+            </div>
+            <div class="floating-cred-badge">
+              <span class="cred-dot" aria-hidden="true"></span>
+              <span id="heroFloatingBadge">17 Verified Credentials</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Academic Journey -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Profile &amp; Education</span>
+          <h2 class="section-title">About &amp; <span>Academic Journey</span></h2>
+          <p class="section-subtitle">
+            Combining strategic management training, verified AI fluency, and a consistent academic merit track record.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-card">
+            <h3>About Me</h3>
+            <div id="aboutParagraphs"></div>
+            <h4 class="sub-label">Core Strategic Pillars</h4>
+            <div class="pillars-2x2" id="aboutPillarsGrid"></div>
+          </article>
+
+          <article class="card academic-card">
+            <h3>Academic Journey</h3>
+            <div class="edu-timeline" id="academicTimeline"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements & Certificate Gallery (2-Column Reference Pattern) -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Verified Credentials</span>
+          <h2 class="section-title">Achievements &amp; <span>Certificate Gallery</span></h2>
+          <p class="section-subtitle">
+            All 17 certificates loaded from <code>assets/certificate/</code>—click any credential to inspect the original document.
+          </p>
+        </div>
+
+        <div class="achievements-grid">
+          <!-- Left: Curated Highlights -->
+          <div class="card highlights-panel">
+            <div class="panel-top">
+              <h3>Recognitions &amp; Leadership</h3>
+              <span class="count-pill">5 Highlights</span>
+            </div>
+            <div class="highlights-stack" id="highlightsStack"></div>
+          </div>
+
+          <!-- Right: Scrollable Certificate Gallery -->
+          <div class="card gallery-panel">
+            <div class="panel-top">
+              <div>
+                <h3>Certificate Gallery</h3>
+                <div class="cert-filter-row" id="certFilterBar" role="tablist" aria-label="Filter certificates">
+                  <button type="button" class="mini-filter active" data-filter="All" role="tab" aria-selected="true">All (17)</button>
+                  <button type="button" class="mini-filter" data-filter="EY" role="tab" aria-selected="false">EY (12)</button>
+                  <button type="button" class="mini-filter" data-filter="Leadership & Merit" role="tab" aria-selected="false">Leadership &amp; Merit (5)</button>
+                </div>
+              </div>
+              <span class="count-pill" id="certCountPill">17 Verified</span>
+            </div>
+
+            <div class="cert-scroll-vault" id="certVault"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Exposure & Training Carousel -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Training &amp; Leadership Exposure</span>
+          <h2 class="section-title">Credentials &amp; <span>Leadership Record</span></h2>
+          <p class="section-subtitle">
+            Structured professional eLearning, national youth dialogue, and disciplined cadet service.
+          </p>
+        </div>
+
+        <div class="card carousel-card" id="experienceCarousel">
+          <div class="carousel-visual" id="expVisual"></div>
+          <div class="carousel-detail" id="expDetail"></div>
+          <div class="carousel-controls">
+            <button type="button" class="carousel-pause-btn" id="expPauseBtn" aria-label="Pause rotation" title="Pause / Resume">
+              ❚❚
+            </button>
+            <div class="carousel-dots" id="expDots" role="tablist" aria-label="Experience slides"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects / Applied Tracks -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head section-head-row">
+          <div>
+            <span class="section-eyebrow">Applied Business Themes</span>
+            <h2 class="section-title">Featured <span>Focus Areas</span></h2>
+            <p class="section-subtitle">
+              Translating certified AI, spreadsheet modeling, design thinking, and governance skills into business value.
+            </p>
+          </div>
+          <div class="scroll-arrows">
+            <button type="button" class="circle-arrow" id="projPrevBtn" aria-label="Scroll projects left">‹</button>
+            <button type="button" class="circle-arrow" id="projNextBtn" aria-label="Scroll projects right">›</button>
+          </div>
+        </div>
+
+        <div class="projects-track" id="projectsTrack"></div>
+        <div class="track-progress-bar" aria-hidden="true">
+          <div class="track-progress-fill" id="projProgressFill"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Expertise Horizontal Accordion -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow">Competency Matrix</span>
+          <h2 class="section-title">Skills &amp; <span>Expertise</span></h2>
+          <p class="section-subtitle">
+            Select a domain panel to explore specific capabilities backed by verified credentials.
+          </p>
+        </div>
+
+        <div class="skills-accordion" id="skillsAccordion"></div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Card -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="card contact-card">
+          <div class="contact-copy-col">
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Let’s build something <span>meaningful</span></h2>
+            <p class="contact-lead">
+              Open to MBA internships, Business Strategy, Operations, and AI-enabled Analyst roles. Reach out directly or request full credential documentation.
+            </p>
+
+            <div class="contact-tiles">
+              <a class="contact-tile" id="contactEmailTile" href="mailto:bharti.banbotra@mba-portfolio.example">
+                <span class="tile-icon" aria-hidden="true">✉</span>
+                <span>
+                  <small>Direct Email</small>
+                  <strong id="contactEmailText">bharti.banbotra@mba-portfolio.example</strong>
+                </span>
+              </a>
+
+              <a class="contact-tile" id="contactLinkedinTile" href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+                <span class="tile-icon" aria-hidden="true">in</span>
+                <span>
+                  <small>LinkedIn</small>
+                  <strong id="contactLinkedinText">linkedin.com/in/bharti-banbotra</strong>
+                </span>
+              </a>
+
+              <button type="button" class="contact-tile contact-tile-btn" id="copyEmailBtn">
+                <span class="tile-icon" aria-hidden="true">⧉</span>
+                <span>
+                  <small>Quick Action</small>
+                  <strong id="copyEmailLabel">Copy Email Address</strong>
+                </span>
+              </button>
+
+              <div class="contact-tile">
+                <span class="tile-icon" aria-hidden="true">⌖</span>
+                <span>
+                  <small>Location</small>
+                  <strong id="contactLocationText">India · Open to Relocation</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form-panel" id="contactForm" novalidate>
+            <h3>Send a Message</h3>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input id="senderName" name="name" type="text" placeholder="Recruiter / Hiring Manager" required />
+            </div>
+            <div class="form-row">
+              <label for="senderEmail">Work Email</label>
+              <input id="senderEmail" name="email" type="email" placeholder="name@company.com" required />
+            </div>
+            <div class="form-row">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" name="message" rows="3" placeholder="Share role details, interview schedule, or inquiry..." required></textarea>
+            </div>
+            <button type="submit" class="btn-pill btn-primary btn-block">Send Inquiry →</button>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Unified Certificate / Document Preview Modal -->
+  <div class="modal-backdrop" id="certModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog-wide" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow" id="certModalEyebrow">Verified Certificate</span>
+          <h2 class="modal-title" id="certModalTitle">Certificate Title</h2>
+        </div>
+        <button type="button" class="modal-close" id="closeCertModal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body cert-modal-body">
+        <div class="cert-meta-bar" id="certModalMeta"></div>
+        <div class="cert-image-stage">
+          <img id="certModalImg" src="" alt="Certificate preview" />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="modal-footer-left">
+          <button type="button" class="btn-pill btn-outline btn-sm" id="rotateCertBtn">↻ Rotate 90°</button>
+          <a class="btn-pill btn-outline btn-sm" id="openCertTabLink" href="#" target="_blank" rel="noopener noreferrer">Open in New Tab</a>
+        </div>
+        <div class="modal-footer-right">
+          <a class="btn-pill btn-primary btn-sm" id="downloadCertLink" href="#" download>Download File</a>
+          <button type="button" class="btn-pill btn-outline btn-sm" id="closeCertModalFooter">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Printable 1-Page Executive CV Modal -->
+  <div class="modal-backdrop" id="resumeModal" hidden aria-hidden="true">
+    <div class="modal-dialog modal-dialog-wide" role="dialog" aria-modal="true" aria-labelledby="resumeModalTitle">
+      <div class="modal-header no-print">
+        <div>
+          <span class="modal-eyebrow">One-Page Format</span>
+          <h2 class="modal-title" id="resumeModalTitle">Executive Curriculum Vitae</h2>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn-pill btn-primary btn-sm" id="printResumeBtn">Print / Save PDF</button>
+          <button type="button" class="modal-close" id="closeResumeModal" aria-label="Close resume modal">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body resume-sheet-wrapper">
+        <article class="resume-sheet" id="resumeSheet"></article>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
